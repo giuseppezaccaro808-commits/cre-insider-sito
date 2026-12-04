@@ -1,0 +1,12 @@
+# File del repository da non pubblicare come pagine del sito
+.git
+.github
+.wrangler
+node_modules
+wrangler.jsonc
+.assetsignore
+.vercelignore
+vercel.json
+.nojekyll
+CNAME
+README.md
