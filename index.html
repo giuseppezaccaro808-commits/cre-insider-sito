@@ -162,6 +162,20 @@
     .sections { gap: 4px 16px; }
     .why { grid-template-columns: 1fr; }
   }
+  /* Il punto del giorno */
+  .oggi { margin-top: 18px; border: 1px solid var(--ink); background: #fff; padding: 14px 18px 16px; }
+  .oggi-head { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; border-bottom: 1px solid var(--rule); padding-bottom: 8px; }
+  .oggi-head .label:first-child { color: var(--accent); }
+  .oggi-head a { text-decoration: none; color: var(--gray); }
+  .oggi-head a:hover { text-decoration: underline; }
+  .oggi-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .oggi-item { display: block; text-decoration: none; padding: 12px 16px 2px 0; }
+  .oggi-item + .oggi-item { border-left: 1px solid var(--rule); padding-left: 16px; }
+  .oggi-item .label { color: var(--accent); }
+  .oggi-item b { display: block; font: 400 21px/1.2 var(--display); margin: 6px 0; }
+  .oggi-item:hover b { text-decoration: underline; text-decoration-thickness: 1px; }
+  .oggi-src { font: 12px var(--sans); color: var(--gray); }
+  @media (max-width: 900px) { .oggi-grid { grid-template-columns: 1fr; } .oggi-item + .oggi-item { border-left: 0; padding-left: 0; border-top: 1px solid var(--rule); } .oggi-item { padding-bottom: 10px; } }
 </style>
 <link rel="alternate" type="application/rss+xml" title="CRE Insider Italia" href="https://cre-insider.online/feed.xml">
 </head>
@@ -170,7 +184,7 @@
   <div class="wrap">
     <div class="topbar label">
       <span id="oggi">Edizione Italia</span><script>try{var d=new Date().toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long",year:"numeric"});document.getElementById("oggi").textContent=d.charAt(0).toUpperCase()+d.slice(1);}catch(e){}</script>
-      <span class="hide-m">Edizione Italia · esce ogni martedì</span>
+      <span class="hide-m">Edizione Italia · il punto ogni giorno, l'analisi il martedì</span>
       <a href="segnali.html">Segnali per le aziende</a>
     </div>
 
@@ -180,6 +194,7 @@
     </header>
 
     <nav class="sections label" aria-label="Sezioni">
+      <a href="oggi/">Il punto del giorno</a>
       <a href="#prima">Uffici</a>
       <a href="articoli/logistica-terreno-last-mile.html">Logistica</a>
       <a href="articoli/uffici-epbd-debito.html">Finanza &amp; ESG</a>
@@ -203,6 +218,10 @@
         <a href="segnali.html"><b>Segnali</b>25 aziende del real estate che si muovono, con la fonte: 190 €</a>
       </div>
     </div>
+
+    <!-- OGGI:INIZIO -->
+    <section class="oggi" aria-label="Il punto del giorno"><div class="oggi-head"><span class="label">Il punto del giorno · venerdì 4 dicembre 2026</span><a class="label" href="oggi/">Tutti i giorni →</a></div><div class="oggi-grid"><a class="oggi-item" href="oggi/2026-12-04.html#f1"><span class="label">Retail · Milano</span><b>Galleria Vittorio Emanuele II, sei spazi in concessione per 18 anni</b><span class="oggi-src">Fonte: Monitorimmobiliare</span></a><a class="oggi-item" href="oggi/2026-12-04.html#f2"><span class="label">Hotel · San Gimignano</span><b>Villasanpaolo Resort &amp; Spa venduto: passa l&#x27;immobile, non la gestione</b><span class="oggi-src">Fonte: Monitorimmobiliare</span></a><a class="oggi-item" href="oggi/2026-12-04.html#f3"><span class="label">Residenze universitarie · Milano</span><b>La Statale apre in via Attendolo Sforza 208 posti letto per gli studenti</b><span class="oggi-src">Fonte: Monitorimmobiliare</span></a></div></section>
+    <!-- OGGI:FINE -->
 
     <main>
       <section class="front" id="prima">
@@ -297,10 +316,10 @@
       </section>
 
       <section class="why">
-        <div class="rv"><strong>Ogni martedì</strong><p>Un'analisi sola, letta in cinque minuti. Non un flusso di notizie.</p></div>
+        <div class="rv"><strong>Ogni giorno, e il martedì</strong><p>Sul sito tre fatti al giorno con la fonte. Il martedì un'analisi sola, letta in cinque minuti.</p></div>
         <div class="rv"><strong>Solo Italia</strong><p>Milano, Roma e le altre piazze: uffici, logistica, retail, riconversioni.</p></div>
         <div class="rv"><strong>Ogni numero ha la sua fonte</strong><p>Ogni dato ha il suo link. Se un numero non si può verificare, non lo pubblichiamo.</p></div>
-        <div class="rv"><strong>Gratis</strong><p>Per chi legge è gratuita. La sostengono pochi sponsor selezionati.</p></div>
+        <div class="rv"><strong>Gratis</strong><p>Per chi legge è gratuita. Per le aziende c'è un servizio a pagamento, <a href="segnali.html">Segnali</a>.</p></div>
       </section>
     </main>
   </div>
