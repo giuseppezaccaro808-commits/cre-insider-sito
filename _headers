@@ -1,2 +1,5 @@
+# Intestazioni uguali a quelle che dava Vercel (controllate il 4/12/2026)
 /*
   Content-Security-Policy: script-src 'self'
+  Strict-Transport-Security: max-age=63072000
+  Access-Control-Allow-Origin: *
