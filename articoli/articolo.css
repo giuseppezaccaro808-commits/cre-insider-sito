@@ -44,3 +44,4 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;paddin
 .cta .done p:first-child{font:400 24px "Libre Caslon Display",Georgia,serif;margin-bottom:12px}.cta .done .small{margin-top:10px}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 [hidden]{display:none!important}
+a.k{text-decoration:none}a.k:hover{text-decoration:underline}

@@ -175,6 +175,7 @@
   .oggi-item b { display: block; font: 400 21px/1.2 var(--display); margin: 6px 0; }
   .oggi-item:hover b { text-decoration: underline; text-decoration-thickness: 1px; }
   .oggi-src { font: 12px var(--sans); color: var(--gray); }
+  @media (min-width: 901px) { .oggi-grid.n2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 900px) { .oggi-grid { grid-template-columns: 1fr; } .oggi-item + .oggi-item { border-left: 0; padding-left: 0; border-top: 1px solid var(--rule); } .oggi-item { padding-bottom: 10px; } }
 </style>
 <link rel="alternate" type="application/rss+xml" title="CRE Insider Italia" href="https://cre-insider.online/feed.xml">
@@ -183,7 +184,7 @@
 <div id="geo" hidden style="background:#111;color:#fff;font:600 13px/1.4 'Libre Franklin',Helvetica,Arial,sans-serif;padding:10px 20px;text-align:center">Reading from outside Italy? <a href="/global/" style="color:#fff;text-decoration:underline">Sourced CRE by CRE Insider</a> is our international edition in English. <button id="geo-x" type="button" aria-label="Close" style="background:none;border:0;color:#fff;font-size:16px;margin-left:10px;cursor:pointer">×</button></div>
   <div class="wrap">
     <div class="topbar label">
-      <span id="oggi">Edizione Italia</span><script>try{var d=new Date().toLocaleDateString("it-IT",{weekday:"long",day:"numeric",month:"long",year:"numeric"});document.getElementById("oggi").textContent=d.charAt(0).toUpperCase()+d.slice(1);}catch(e){}</script>
+      <span id="oggi">Edizione Italia</span>
       <span class="hide-m">Edizione Italia · il punto ogni giorno, l'analisi il martedì</span>
       <a href="segnali.html">Segnali per le aziende</a>
     </div>
@@ -195,10 +196,13 @@
 
     <nav class="sections label" aria-label="Sezioni">
       <a href="oggi/">Il punto del giorno</a>
-      <a href="#prima">Uffici</a>
-      <a href="articoli/logistica-terreno-last-mile.html">Logistica</a>
-      <a href="articoli/uffici-epbd-debito.html">Finanza &amp; ESG</a>
-      <a href="articoli/riconversioni-uffici.html">Riconversioni</a>
+      <a href="settori/uffici.html">Uffici</a>
+      <a href="settori/logistica.html">Logistica</a>
+      <a href="settori/hotel.html">Hotel</a>
+      <a href="settori/retail.html">Retail</a>
+      <a href="settori/residenze.html">Living</a>
+      <a href="settori/data-center.html">Data center</a>
+      <a href="settori/rigenerazione.html">Rigenerazione</a>
       <a href="#report">Report gratuito</a>
       <a href="segnali.html" class="sp">Segnali per le aziende</a>
     </nav>
@@ -220,7 +224,7 @@
     </div>
 
     <!-- OGGI:INIZIO -->
-    <section class="oggi" aria-label="Il punto del giorno"><div class="oggi-head"><span class="label">Il punto del giorno · venerdì 4 dicembre 2026</span><a class="label" href="oggi/">Tutti i giorni →</a></div><div class="oggi-grid"><a class="oggi-item" href="oggi/2026-12-04.html#f1"><span class="label">Retail · Milano</span><b>Galleria Vittorio Emanuele II, sei spazi in concessione per 18 anni</b><span class="oggi-src">Fonte: Monitorimmobiliare</span></a><a class="oggi-item" href="oggi/2026-12-04.html#f2"><span class="label">Hotel · San Gimignano</span><b>Villasanpaolo Resort &amp; Spa venduto: passa l&#x27;immobile, non la gestione</b><span class="oggi-src">Fonte: Monitorimmobiliare</span></a><a class="oggi-item" href="oggi/2026-12-04.html#f3"><span class="label">Residenze universitarie · Milano</span><b>La Statale apre in via Attendolo Sforza 208 posti letto per gli studenti</b><span class="oggi-src">Fonte: Monitorimmobiliare</span></a></div></section>
+    <section class="oggi" aria-label="Il punto del giorno"><div class="oggi-head"><span class="label">Il punto del giorno · sabato 5 dicembre 2026</span><a class="label" href="oggi/">Tutti i giorni →</a></div><div class="oggi-grid n2"><a class="oggi-item" href="oggi/2026-12-05.html#f1"><span class="label">Rigenerazione · Novara</span><b>Permuta firmata con il Demanio: l&#x27;ex caserma Passalacqua diventa la cittadella comunale di Novara</b><span class="oggi-src">Fonte: Malpensa24</span></a><a class="oggi-item" href="oggi/2026-12-05.html#f2"><span class="label">Rigenerazione · Milano</span><b>Ex Plasmon di via Cadolini: tre edifici per uffici, due residenziali e una torre alberghiera</b><span class="oggi-src">Fonte: Urbanfile</span></a></div></section>
     <!-- OGGI:FINE -->
 
     <main>
@@ -316,7 +320,7 @@
       </section>
 
       <section class="why">
-        <div class="rv"><strong>Ogni giorno, e il martedì</strong><p>Sul sito tre fatti al giorno con la fonte. Il martedì un'analisi sola, letta in cinque minuti.</p></div>
+        <div class="rv"><strong>Ogni giorno, e il martedì</strong><p>Sul sito i fatti del giorno, ognuno con la fonte. Il martedì un'analisi sola, letta in cinque minuti.</p></div>
         <div class="rv"><strong>Solo Italia</strong><p>Milano, Roma e le altre piazze: uffici, logistica, retail, riconversioni.</p></div>
         <div class="rv"><strong>Ogni numero ha la sua fonte</strong><p>Ogni dato ha il suo link. Se un numero non si può verificare, non lo pubblichiamo.</p></div>
         <div class="rv"><strong>Gratis</strong><p>Per chi legge è gratuita. Per le aziende c'è un servizio a pagamento, <a href="segnali.html">Segnali</a>.</p></div>

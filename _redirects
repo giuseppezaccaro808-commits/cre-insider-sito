@@ -2,6 +2,8 @@
 / /index.html 200
 /oggi/ /oggi/index.html 200
 /global/ /global/index.html 200
+/settori/ /settori/index.html 200
 # Cartelle senza barra finale: rimando permanente alla versione con la barra
 /oggi /oggi/ 301
 /global /global/ 301
+/settori /settori/ 301
