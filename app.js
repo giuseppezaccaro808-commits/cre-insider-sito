@@ -44,7 +44,7 @@
     btn.firstElementChild.textContent = 'Invio…';
     var d = new FormData(sp);
     var body = 'Nome: ' + (d.get('nome') || '') + '\nAzienda: ' + (d.get('azienda') || '') + '\nEmail: ' + (d.get('email') || '') + '\n\n' + (d.get('messaggio') || '');
-    window.location.href = 'mailto:giuseppezaccaro808@gmail.com?subject=' + encodeURIComponent('Richiesta media kit CRE Insider - ' + (d.get('azienda') || '')) + '&body=' + encodeURIComponent(body);
+    window.location.href = 'mailto:giuseppezaccaro808@gmail.com?subject=' + encodeURIComponent('Richiesta campione Segnali - ' + (d.get('azienda') || '')) + '&body=' + encodeURIComponent(body);
     sp.hidden = true;
     document.getElementById('sponsor-grazie').hidden = false;
   });
