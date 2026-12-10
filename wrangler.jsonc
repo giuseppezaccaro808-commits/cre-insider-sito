@@ -1,12 +1,13 @@
 // Hosting di cre-insider.online su Cloudflare (Workers con file statici), dal 4/12/2026.
 // html_handling "none": gli indirizzi .html restano identici (nessun redirect verso indirizzi senza .html).
 // Le cartelle (/, /oggi/, /global/) sono servite dalle regole 200 in _redirects.
+// not_found_handling "404-page": gli indirizzi inesistenti ricevono 404.html con stato 404 (dal 10/12/2026).
 {
   "name": "cre-insider-sito",
   "compatibility_date": "2026-12-04",
   "assets": {
     "directory": ".",
     "html_handling": "none",
-    "not_found_handling": "none"
+    "not_found_handling": "404-page"
   }
 }
