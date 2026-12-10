@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://cre-insider.online/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://cre-insider.online/</loc><lastmod>2026-12-10</lastmod></url>
 <url><loc>https://cre-insider.online/articoli/piani-citta-immobili-pubblici.html</loc><lastmod>2026-12-10</lastmod></url>
 <url><loc>https://cre-insider.online/articoli/hotel-lusso-edifici-storici.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://cre-insider.online/segnali.html</loc><lastmod>2026-12-04</lastmod></url>
@@ -18,15 +18,16 @@
   <url><loc>https://cre-insider.online/global/signals.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://cre-insider.online/global/briefing-01.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://cre-insider.online/global/briefing-02.html</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>https://cre-insider.online/oggi/</loc><lastmod>2026-12-05</lastmod><changefreq>daily</changefreq></url>
+<url><loc>https://cre-insider.online/oggi/</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq></url>
 <url><loc>https://cre-insider.online/oggi/2026-12-04.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://cre-insider.online/oggi/2026-12-05.html</loc><lastmod>2026-12-05</lastmod></url>
 <url><loc>https://cre-insider.online/settori/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://cre-insider.online/settori/uffici.html</loc><lastmod>2026-11-14</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://cre-insider.online/settori/logistica.html</loc><lastmod>2026-11-14</lastmod><changefreq>weekly</changefreq></url>
+<url><loc>https://cre-insider.online/settori/logistica.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://cre-insider.online/settori/hotel.html</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://cre-insider.online/settori/retail.html</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://cre-insider.online/settori/residenze.html</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://cre-insider.online/settori/data-center.html</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq></url>
+<url><loc>https://cre-insider.online/settori/data-center.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://cre-insider.online/settori/rigenerazione.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq></url>
+<url><loc>https://cre-insider.online/oggi/2026-12-10.html</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>
