@@ -45,3 +45,31 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;paddin
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 [hidden]{display:none!important}
 a.k{text-decoration:none}a.k:hover{text-decoration:underline}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.grafico{margin:26px 0 30px;padding:14px 0 10px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.grafico figcaption .label{color:var(--accent);display:block}
+.grafico figcaption b{display:block;font:600 16px/1.35 "Libre Franklin",Helvetica,Arial,sans-serif;margin:4px 0 12px}
+.barre{width:100%;border-collapse:collapse;font:15px/1.3 "Libre Franklin",Helvetica,Arial,sans-serif}
+.barre th{font-weight:400;text-align:left;padding:5px 10px 5px 0;width:38%;vertical-align:middle}
+.barre td{padding:5px 0;vertical-align:middle}
+.barre tr.tot th{font-weight:600}
+.barre tr.tot th,.barre tr.tot td{border-bottom:1px solid var(--rule);padding-bottom:9px}
+.barre tr.tot+tr th,.barre tr.tot+tr td{padding-top:9px}
+.pista{position:relative;display:block;height:22px}
+.pista .z{position:absolute;left:31.25%;top:-5px;bottom:-5px;border-left:1px solid #8a8a8a}
+.pista .b{position:absolute;top:4px;height:14px}
+.pista .b.pos{background:#2271a6;border-radius:0 4px 4px 0}
+.pista .b.neg{background:#b03f33;border-radius:4px 0 0 4px}
+.pista .b.tot{background:#5e5e5e}
+.pista .v{position:absolute;top:0;font:600 13px/22px "Libre Franklin",Helvetica,Arial,sans-serif;color:var(--ink);padding-left:6px;white-space:nowrap}
+.pista .v.neg{transform:translateX(-100%);padding:0 6px 0 0}
+.nota-g{font:13px/1.45 "Libre Franklin",Helvetica,Arial,sans-serif;color:var(--gray);margin-top:10px}
+.tab{width:100%;border-collapse:collapse;font:15px/1.4 "Libre Franklin",Helvetica,Arial,sans-serif;margin:0 0 20px}
+.tab th,.tab td{padding:8px 6px;border-bottom:1px solid var(--rule);text-align:right}
+.tab th:first-child,.tab td:first-child{text-align:left;padding-left:0}
+.tab tbody th{font-weight:400}
+.tab thead th{font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--gray);border-bottom:2px solid var(--ink)}
+.foto{margin:26px 0}
+.foto img{width:100%;height:auto;display:block}
+.foto figcaption{font:13px/1.4 "Libre Franklin",Helvetica,Arial,sans-serif;color:var(--gray);margin-top:6px}
+@media(max-width:600px){.barre,.barre tbody{display:block}.barre tr{display:block;padding:3px 0}.barre th,.barre td{display:block;width:100%;padding:2px 0}.barre tr.tot{border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:6px}.barre tr.tot th,.barre tr.tot td{border:0;padding-bottom:2px}.barre tr.tot+tr th,.barre tr.tot+tr td{padding-top:2px}}
