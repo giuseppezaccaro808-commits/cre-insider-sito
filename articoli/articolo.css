@@ -73,3 +73,9 @@ a.k{text-decoration:none}a.k:hover{text-decoration:underline}
 .foto img{width:100%;height:auto;display:block}
 .foto figcaption{font:13px/1.4 "Libre Franklin",Helvetica,Arial,sans-serif;color:var(--gray);margin-top:6px}
 @media(max-width:600px){.barre,.barre tbody{display:block}.barre tr{display:block;padding:3px 0}.barre th,.barre td{display:block;width:100%;padding:2px 0}.barre tr.tot{border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:6px}.barre tr.tot th,.barre tr.tot td{border:0;padding-bottom:2px}.barre tr.tot+tr th,.barre tr.tot+tr td{padding-top:2px}}
+.dopo{margin:40px 0 0;border-top:2px solid var(--ink);padding-top:10px}.dopo h2{color:var(--accent)}
+.dopo-i{font:15px/1.55 "Libre Franklin",Helvetica,Arial,sans-serif;color:var(--gray);margin:6px 0 2px}
+.dopo ul{list-style:none;margin:0;padding:0}.dopo li{padding:14px 0;border-bottom:1px solid var(--rule)}
+.dopo-f{display:block;text-decoration:none}.dopo-f .label{color:var(--gray)}.dopo-f b{display:block;font:400 22px/1.25 "Libre Caslon Display",Georgia,serif;margin-top:4px}.dopo-f:hover b{text-decoration:underline}
+.dopo-s{display:block;font:13px/1.45 "Libre Franklin",Helvetica,Arial,sans-serif;color:var(--gray);margin-top:6px}.dopo-s a{color:var(--ink)}
+.dopo-t{margin-top:12px}
